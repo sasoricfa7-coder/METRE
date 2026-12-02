@@ -19,7 +19,7 @@
       "type": "calcul",
       "lignes": [
         "V = S_D x h",
-        "= 36,09 x 0,3",
+        "= 56,09 x 0,3",
         "V = 16,82 m³"
       ]
     },
@@ -124,9 +124,7 @@
       ]
     }
   ],
-  "alertes": [
-    "Sur la ligne '= 36,09 x 0,3', le premier chiffre du nombre 36,09 ressemble à un 3 mais pourrait être un 5 mal formé."
-  ],
+  "alertes": [],
   "continue_sur_page_suivante": false,
   "_modele": "gemini-3.6-flash"
 }

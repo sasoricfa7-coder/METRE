@@ -105,12 +105,12 @@
       "lignes": [
         "SD = ST - SH",
         "ST = 7,45 x 6,45",
-        "ST = 48,051 m²",
+        "ST = 48,05 m²",
         "SH = L x l",
         "= 1,70 x 1,05",
         "SH = 1,785 m²",
         "SD = ST - SH",
-        "= 48,051 - 1,785",
+        "= 48,05 - 1,785",
         "SD = 46,265 m²"
       ]
     },
@@ -128,8 +128,7 @@
     }
   ],
   "alertes": [
-    "La notation 'SD' (Surface Décapée) ou 'Sb' est légèrement ambiguë dans le premier titre de section, retranscrite 'SD' d'après la suite des calculs.",
-    "Dans la ligne 'ST = 48,051 m²', le chiffre '1' après 48,05 paraît être une surcharge ou une valeur arrondie/écrite '48,051'."
+    "La notation 'SD' (Surface Décapée) ou 'Sb' est légèrement ambiguë dans le premier titre de section, retranscrite 'SD' d'après la suite des calculs."
   ],
   "continue_sur_page_suivante": false,
   "_modele": "gemini-3.6-flash"
