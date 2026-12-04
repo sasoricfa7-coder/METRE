@@ -1,0 +1,117 @@
+{
+  "contenu": [
+    {
+      "type": "paragraphe",
+      "texte": "Calculons la longueur développée des murs en élévation"
+    },
+    {
+      "type": "calcul",
+      "lignes": [
+        "LdT = LdH + LdV + Larc",
+        "LdH = 5,75 + 4,60 = 10,35 m",
+        "LdV = 4,10 + 4,10 + 3,10 = 11,30 m",
+        "Larc = (2 * pi * R) / 4 = (2 * pi * (1,075)) / 4 = 1,689 m",
+        "LdT = LdH + LdV + Larc",
+        "= 10,35 + 11,30 + 1,689",
+        "LdT = 23,339 m."
+      ]
+    },
+    {
+      "type": "titre",
+      "texte": "2) Calcul de la longueur développée du mur avec les poteaux porteurs ou non porteurs"
+    },
+    {
+      "type": "titre",
+      "texte": "Exercice d'application"
+    },
+    {
+      "type": "titre",
+      "texte": "* Cas 1"
+    },
+    {
+      "type": "schema",
+      "description": "Vue en plan schématique avec axes, cotes de structures et poteaux carrés aux intersections.",
+      "elements": [
+        {
+          "genre": "rectangle",
+          "role": "structure de murs avec poteaux aux angles et intersections",
+          "largeur_cote": "3.00 + 2.30",
+          "hauteur_cote": "2.15 + 1.75"
+        }
+      ],
+      "cotes": [
+        {
+          "valeur": "20",
+          "mesure": "épaisseur poteau angle haut-gauche",
+          "position": "gauche"
+        },
+        {
+          "valeur": "2.15",
+          "mesure": "hauteur travée supérieure",
+          "position": "gauche"
+        },
+        {
+          "valeur": "20",
+          "mesure": "épaisseur poteau intermédiaire gauche",
+          "position": "gauche"
+        },
+        {
+          "valeur": "1.75",
+          "mesure": "hauteur travée inférieure",
+          "position": "gauche"
+        },
+        {
+          "valeur": "20",
+          "mesure": "épaisseur poteau angle bas-gauche",
+          "position": "gauche"
+        },
+        {
+          "valeur": "3.00",
+          "mesure": "largeur travée gauche",
+          "position": "centre"
+        },
+        {
+          "valeur": "20",
+          "mesure": "épaisseur poteau intermédiaire central",
+          "position": "centre"
+        },
+        {
+          "valeur": "2.30",
+          "mesure": "largeur travée droite",
+          "position": "centre-droit"
+        },
+        {
+          "valeur": "20",
+          "mesure": "épaisseur poteau droit",
+          "position": "droit"
+        }
+      ],
+      "hachures": [],
+      "couleurs": [],
+      "annotations": [
+        "20",
+        "2.15",
+        "20",
+        "1.75",
+        "20",
+        "3.00",
+        "20",
+        "2.30",
+        "20"
+      ]
+    },
+    {
+      "type": "paragraphe",
+      "texte": "Les murs en élévation sont réalisés en agglos pleins de 20x20x40cm"
+    },
+    {
+      "type": "paragraphe",
+      "texte": "- Calculer la longueur développée de murs de soubassement."
+    }
+  ],
+  "alertes": [
+    "Dans la ligne manuscrite sous le titre 2), le mot 'non' est écrit deux fois de suite ('ou non non porteurs') et a été corrigé en 'ou non porteurs'."
+  ],
+  "continue_sur_page_suivante": true,
+  "_modele": "gemini-3.6-flash"
+}
