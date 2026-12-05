@@ -72,7 +72,7 @@
       ],
       "couleurs": [],
       "annotations": [
-        "décaissement",
+        "débordement",
         "h = 30 cm",
         "SH1",
         "SH2"
@@ -119,7 +119,6 @@
     }
   ],
   "alertes": [
-    "Le mot situé au-dessus de 'h = 30 cm' est transcrit 'décaissement' d'après le contexte et les lettres visibles, bien que l'écriture manuscrite soit serrée.",
     "Les cotes de valeur '1' et les flèches situées dans les coins supérieur droit et inférieur gauche du schéma intérieur sont de lecture délicate."
   ],
   "continue_sur_page_suivante": false,
