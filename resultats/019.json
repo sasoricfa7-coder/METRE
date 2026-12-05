@@ -49,8 +49,7 @@
         "40",
         "2,90",
         "2,80",
-        "1,20",
-        "2,02"
+        "1,20"
       ]
     },
     {
@@ -68,15 +67,15 @@
     {
       "type": "calcul",
       "lignes": [
-        "Ldt = Ldu + Ldv",
-        "Ldu = 2,9 + 2,9",
-        "Ldu = 5,8 m",
+        "LdT = LdH + Ldv",
+        "LdH = 2,9 + 2,9",
+        "LdH = 5,8 m",
         "Ldv = 2,15 + 2,15",
         "Ldv = 4,3 m",
-        "Ldt = Ldu + Ldv",
+        "LdT = LdH + Ldv",
         "= 5,8 + 4,3",
-        "Ldt = 10,1 m",
-        "V = Ldt x h x l",
+        "LdT = 10,1 m",
+        "V = LdT x h x l",
         "= 10,1 x 0,5 x 0,4",
         "V = 2,02 m³"
       ]

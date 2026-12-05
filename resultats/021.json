@@ -31,12 +31,12 @@
     {
       "type": "calcul",
       "lignes": [
-        "V = (L x l) - (Section poteau) x h x n avec"
+        "V = (L x l) - (Section poteau) x h x m avec"
       ]
     },
     {
       "type": "paragraphe",
-      "texte": "L : longueur de la fouille en semelle isolée\nl : largeur de la fouille en semelle isolée\nh : hauteur du remblai\nn : nombre de fouille de semelle isolée"
+      "texte": "L : longueur de la fouille en semelle isolée\nl : largeur de la fouille en semelle isolée\nh : hauteur du remblai\nm : nombre de fouille de semelle isolée"
     },
     {
       "type": "titre",
@@ -93,14 +93,11 @@
       ],
       "hachures": [],
       "couleurs": [],
-      "annotations": [
-        "2 / 1"
-      ]
+      "annotations": []
     }
   ],
   "alertes": [
-    "Dans la formule des semelles isolées, les parenthèses globales autour de la surface nette ne sont pas tracées, la ligne se termine par 'avec' en dehors du cadre.",
-    "L'inscription '2 / 1' ou similaire en bas à droite sous le schéma est d'origine et de signification incertaines."
+    "Dans la formule des semelles isolées, les parenthèses globales autour de la surface nette ne sont pas tracées, la ligne se termine par 'avec' en dehors du cadre."
   ],
   "continue_sur_page_suivante": true,
   "_modele": "gemini-3.8-flash"

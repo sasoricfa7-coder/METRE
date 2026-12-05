@@ -7,9 +7,9 @@
     {
       "type": "calcul",
       "lignes": [
-        "V = (L x l) x h x n",
+        "V = (L x l) x h x m",
         "= (1 x 1) x 0,8 x 2",
-        "V = 1,6 m3"
+        "V = 1,6 m³"
       ]
     },
     {
@@ -19,9 +19,9 @@
     {
       "type": "calcul",
       "lignes": [
-        "VT = Vsf + Voi",
+        "VT = Vsf + Vsi",
         "= [illisible] 2,02 + 1,6",
-        "VT = 3,62 m3"
+        "VT = 3,62 m³"
       ]
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "type": "paragraphe",
-      "texte": "Le remblai provenant des fouilles est évalué au m3."
+      "texte": "Le remblai provenant des fouilles est évalué au m³."
     },
     {
       "type": "paragraphe",
