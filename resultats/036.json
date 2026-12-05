@@ -26,19 +26,19 @@
     {
       "type": "calcul",
       "lignes": [
-        "Lds = Ldh + Ldv",
-        "Ldh = 3 + 3 + 2,3 + 2,3 + 2,3",
-        "Ldh = 12,90 m",
-        "Ldv = 4,10 + 1,75 + 2,15 + 1,75 + 2,15",
-        "Ldv = 11,90 m",
-        "Lds = Ldh + Ldv",
+        "LdT = LdH + LdV",
+        "LdH = 3 + 3 + 2,3 + 2,3 + 2,3",
+        "LdH = 12,90 m",
+        "LdV = 4,10 + 1,75 + 2,15 + 1,75 + 2,15",
+        "LdV = 11,90 m",
+        "LdT = LdH + LdV",
         "= 12,90 m + 11,90 m",
-        "Lds = 24,80 m"
+        "LdT = 24,80 m"
       ]
     },
     {
       "type": "paragraphe",
-      "texte": "Pour calculer la Lds du mur avec les poteaux (porteurs ou non porteurs), il suffit de considérer la longueur horizontale et soustraire les poteaux ; ou encore, il suffit de considérer la longueur horizontale entre deux poteaux, ensuite considérer la longueur verticale et soustraire les poteaux ou il suffit de considérer la longueur verticale entre les poteaux."
+      "texte": "Pour calculer la LdT du mur avec les poteaux (porteurs ou non porteurs), il suffit de considérer la longueur horizontale et soustraire les poteaux ; ou encore, il suffit de considérer la longueur horizontale entre deux poteaux, ensuite considérer la longueur verticale et soustraire les poteaux ou il suffit de considérer la longueur verticale entre les poteaux."
     }
   ],
   "alertes": [],

@@ -17,7 +17,7 @@
     },
     {
       "type": "titre",
-      "texte": "03/12/2025 x Cas 2 :"
+      "texte": "* Cas 2 :"
     },
     {
       "type": "schema",
@@ -37,7 +37,7 @@
           "position": "haut-gauche"
         },
         {
-          "valeur": "1.60",
+          "valeur": "1.50",
           "mesure": "hauteur pièce",
           "position": "gauche"
         },
@@ -49,11 +49,6 @@
         {
           "valeur": "1.20",
           "mesure": "hauteur pièce",
-          "position": "bas-gauche"
-        },
-        {
-          "valeur": "12",
-          "mesure": "épaisseur mur",
           "position": "bas-gauche"
         },
         {
@@ -86,10 +81,9 @@
       "couleurs": [],
       "annotations": [
         "15",
-        "1.60",
+        "1.50",
         "15",
         "1.20",
-        "12",
         "15",
         "1.50",
         "15",
@@ -99,7 +93,7 @@
     },
     {
       "type": "paragraphe",
-      "texte": "Les murs en élévations sont réalisés en agglos creux de 15x20x40 cm tandis que les murs de soubassement sont réalisés en agglos plein de 20x20x40 cm."
+      "texte": "Les murs en élévations sont réalisés en agglos creux de 15x20x40 cm tandis que les murs de soubassement sont réalisés en agglos pleins de 20x20x40 cm."
     },
     {
       "type": "paragraphe",
@@ -110,9 +104,7 @@
       "texte": "2) Calculer la longueur développée du mur en élévation."
     }
   ],
-  "alertes": [
-    "Le terme 'agglos plein de 20x20x40 cm' contient une faute d'accord au singulier ('plein' au lieu de 'pleins'), corrigée dans le texte transcrit selon la règle 3."
-  ],
+  "alertes": [],
   "continue_sur_page_suivante": true,
   "_modele": "gemini-3.5-flash-lite"
 }

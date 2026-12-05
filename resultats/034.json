@@ -7,12 +7,12 @@
     {
       "type": "calcul",
       "lignes": [
-        "Lds = Ldh + Ldv",
-        "Ldh = 5,75 + 5,75 = 11,50 m",
-        "Ldv = 4,10 + 4,10 + 4,10 = 12,30 m",
-        "Lds = Ldh + Ldv",
+        "LdT = LdH + LdV",
+        "LdH = 5,75 + 5,75 = 11,50 m",
+        "LdV = 4,10 + 4,10 + 4,10 = 12,30 m",
+        "LdT = LdH + LdV",
         "= 11,50 + 12,30",
-        "Lds = 23,80 m"
+        "LdT = 23,80 m"
       ]
     },
     {
@@ -57,11 +57,6 @@
           "position": "droite"
         },
         {
-          "valeur": "1.20",
-          "mesure": "hauteur du coin arrondi",
-          "position": "droite"
-        },
-        {
           "valeur": "4.45",
           "mesure": "longueur intérieure totale au bas",
           "position": "bas"
@@ -87,9 +82,8 @@
         "15",
         "4.10",
         "3.10",
-        "1.20",
         "4.45",
-        "100",
+        "1.00",
         "15"
       ]
     },
@@ -139,8 +133,7 @@
     }
   ],
   "alertes": [
-    "Dans le premier paragraphe du texte énoncé, 'en réalisés' a été corrigé en 'réalisés'.",
-    "Le nombre '34' apparaît tout en bas à droite de la page."
+    "Dans le premier paragraphe du texte énoncé, 'en réalisés' a été corrigé en 'réalisés'."
   ],
   "continue_sur_page_suivante": true,
   "_modele": "gemini-3.6-flash"

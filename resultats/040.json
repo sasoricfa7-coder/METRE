@@ -6,7 +6,7 @@
     },
     {
       "type": "paragraphe",
-      "texte": "Pour le calcul de la surface de la maçonnerie dans le cas des fondations (mur de soubassement), on procède de la manière suivante :\nS = Ld x H avec\nLd : longueur développée totale des murs.\nH : hauteur du mur.\nS : surface."
+      "texte": "Pour le calcul de la surface de la maçonnerie dans le cas des fondations (mur de soubassement), on procède de la manière suivante :\nS = LdT x H avec\nLdT : longueur développée totale des murs.\nH : hauteur du mur.\nS : surface."
     },
     {
       "type": "paragraphe",
@@ -19,12 +19,12 @@
     {
       "type": "calcul",
       "lignes": [
-        "Sbrute = Ld x H_moy"
+        "Sbrute = LdT x Hmoy"
       ]
     },
     {
       "type": "paragraphe",
-      "texte": "Ld : longueur développée totale.\nH_moy : hauteur moyenne de la maçonnerie en élévation.\nSbrute : surface brute de la maçonnerie."
+      "texte": "LdT : longueur développée totale.\nHmoy : hauteur moyenne de la maçonnerie en élévation.\nSbrute : surface brute de la maçonnerie."
     }
   ],
   "alertes": [
