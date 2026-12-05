@@ -73,7 +73,7 @@
       ],
       "cotes": [
         {
-          "valeur": "B1",
+          "valeur": "S1",
           "mesure": "section ou désignation de poutre",
           "position": "haut"
         },
@@ -123,7 +123,7 @@
           "position": "bas-gauche"
         },
         {
-          "valeur": "B1",
+          "valeur": "S1",
           "mesure": "désignation de la semelle filante / poutre droite",
           "position": "bas-droit"
         }
@@ -132,7 +132,7 @@
       "couleurs": [],
       "annotations": [
         "Donnée : S1 = 80 x 80 x 25 cm",
-        "B1 = 45 x 20 cm"
+        "SF = 45 x 20 cm"
       ]
     },
     {
@@ -144,9 +144,7 @@
       "texte": "2) Calculer le volume de remblai sous dallage."
     }
   ],
-  "alertes": [
-    "Dans les données sous le deuxième schéma, la valeur '45 x 20 cm' pour B1 présente un premier chiffre peu lisible (hésitation entre 45, 15 ou 45)."
-  ],
+  "alertes": [],
   "continue_sur_page_suivante": true,
   "_modele": "gemini-3.6-flash"
 }

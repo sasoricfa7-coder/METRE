@@ -7,7 +7,7 @@
     {
       "type": "calcul",
       "lignes": [
-        "V = L x l - (Section poteaux) x h x n",
+        "V = L x l - (Section poteaux) x h x m",
         "= 0,8 x 0,8 - (0,2 x 0,2) x 0,6 x 3",
         "V = 0,57 m³"
       ]
@@ -31,7 +31,7 @@
     {
       "type": "calcul",
       "lignes": [
-        "VT = Vsp + Vsi + Vsous dallage",
+        "VT = Vsf + Vsi + Vsous dallage",
         "= 1,048 + 0,57 + 21,94",
         "VT = 23,558 m³",
         "Vf = VT x (1 + 10/100)",

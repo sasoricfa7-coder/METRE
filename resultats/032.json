@@ -1,10 +1,6 @@
 {
   "contenu": [
     {
-      "type": "paragraphe",
-      "texte": "26/11/2025"
-    },
-    {
       "type": "titre",
       "texte": "Chapitre 2 : Les maçonneries"
     },
@@ -44,16 +40,9 @@
         "Ldv = Longueur développée verticale",
         "Ldt = Ldh + Ldv + Larc"
       ]
-    },
-    {
-      "type": "paragraphe",
-      "texte": "32"
     }
   ],
-  "alertes": [
-    "Date '26/11/2025' écrite dans la marge en haut à gauche.",
-    "Nombre '32' présent en bas à droite de la page."
-  ],
+  "alertes": [],
   "continue_sur_page_suivante": false,
   "_modele": "gemini-3.6-flash"
 }

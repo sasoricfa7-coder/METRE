@@ -92,7 +92,7 @@
     },
     {
       "type": "paragraphe",
-      "texte": "Les murs en élévation sont réalisés en agglos creux de 15 x 20 x 50."
+      "texte": "Les murs en élévation sont réalisés en agglos creux de 15 x 20 x 40."
     },
     {
       "type": "paragraphe",
@@ -126,7 +126,6 @@
     }
   ],
   "alertes": [
-    "Les dimensions de l'agglo en fin de ligne sont légèrement enclines en bord de page ('15 x 20 x 50' ou '15 x 20 x 40').",
     "La solution n'est qu'amorcée par un schéma, les calculs continuent sur la page suivante."
   ],
   "continue_sur_page_suivante": true,
