@@ -19,12 +19,12 @@
     {
       "type": "calcul",
       "lignes": [
-        "S_brute = Ld x H_moy"
+        "Sbrute = Ld x H_moy"
       ]
     },
     {
       "type": "paragraphe",
-      "texte": "Ld : longueur développée totale.\nH_moy : hauteur moyenne de la maçonnerie en élévation.\nS_brute : surface brute de la maçonnerie."
+      "texte": "Ld : longueur développée totale.\nH_moy : hauteur moyenne de la maçonnerie en élévation.\nSbrute : surface brute de la maçonnerie."
     }
   ],
   "alertes": [

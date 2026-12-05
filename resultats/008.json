@@ -3,12 +3,12 @@
     {
       "type": "calcul",
       "lignes": [
-        "S_H = B x h / 2",
+        "SH = B x h / 2",
         "= 3 x 3 / 2",
-        "S_H = 4,5 m²",
-        "S_D = S_T - S_H",
+        "SH = 4,5 m²",
+        "SD = ST - SH",
         "= 60,59 - 4,5",
-        "S_D = 56,09 m²"
+        "SD = 56,09 m²"
       ]
     },
     {
@@ -18,7 +18,7 @@
     {
       "type": "calcul",
       "lignes": [
-        "V = S_D x h",
+        "V = SD x h",
         "= 56,09 x 0,3",
         "V = 16,82 m³"
       ]

@@ -3,9 +3,9 @@
     {
       "type": "calcul",
       "lignes": [
-        "L_dv = 2,70 + 0,55 + 3,70 = 6,95 m",
-        "L_dt = 10,65 + 6,95",
-        "L_dt = 17,60 m"
+        "Ldv = 2,70 + 0,55 + 3,70 = 6,95 m",
+        "Ldt = 10,65 + 6,95",
+        "Ldt = 17,60 m"
       ]
     },
     {
@@ -15,9 +15,9 @@
     {
       "type": "calcul",
       "lignes": [
-        "V = L_dt \\times l \\times h",
-        "= 17,60 \\times 0,45 \\times 0,5",
-        "V = 3,96 m^3"
+        "V = Ldt x l x h",
+        "= 17,60 x 0,45 x 0,5",
+        "V = 3,96 m³"
       ]
     },
     {
@@ -118,19 +118,19 @@
     {
       "type": "calcul",
       "lignes": [
-        "S_D = S_T - S_H",
-        "S_T = L \\times l",
-        "= 7 \\times 5",
-        "S_T = 35 m^2",
-        "S_H = c \\times c - (\\frac{\\pi R^2}{4})",
-        "= 2 \\times 2 - (\\frac{\\pi R^2}{4})",
-        "S_H = 0,86 m^2"
+        "SD = ST - SH",
+        "ST = L x l",
+        "= 7 x 5",
+        "ST = 35 m²",
+        "SH = c x c - (π R² / 4)",
+        "= 2 x 2 - (π R² / 4)",
+        "SH = 0,86 m²"
       ]
     }
   ],
   "alertes": [
-    "Le détail de la formule de S_H réutilise les variables symboliques R^2 au lieu de substituer directement la valeur dans l'étape intermédiaire.",
-    "Le résultat final de S_D = S_T - S_H n'est pas encore calculé sur cette page."
+    "Le détail de la formule de SH réutilise les variables symboliques R² au lieu de substituer directement la valeur dans l'étape intermédiaire.",
+    "Le résultat final de SD = ST - SH n'est pas encore calculé sur cette page."
   ],
   "continue_sur_page_suivante": true,
   "_modele": "gemini-3.6-flash"

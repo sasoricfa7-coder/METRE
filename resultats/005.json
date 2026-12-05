@@ -121,7 +121,7 @@
     }
   ],
   "alertes": [
-    "Le symbole pi est écrit graphiquement sous forme de lettre grecque ou approximation dans le premier bloc de calcul."
+    "Le symbole π est écrit graphiquement sous forme de lettre grecque ou approximation dans le premier bloc de calcul."
   ],
   "continue_sur_page_suivante": true,
   "_modele": "gemini-3.5-flash-lite"

@@ -3,9 +3,9 @@
     {
       "type": "calcul",
       "lignes": [
-        "S.D = S.T - S.H",
-        "S.D = 35 - 0.86",
-        "S.D = 34.14 m²"
+        "SD = ST - SH",
+        "SD = 35 - 0,86",
+        "SD = 34,14 m²"
       ]
     },
     {
@@ -16,38 +16,38 @@
       "type": "calcul",
       "lignes": [
         "LdT = LdH + LdV + Larc",
-        "LdH = 5.30 + 4.15",
-        "LdH = 9.45 m"
+        "LdH = 5,30 + 4,15",
+        "LdH = 9,45 m"
       ]
     },
     {
       "type": "calcul",
       "lignes": [
-        "LdV = 2.40 + 1.70",
-        "LdV = 4.10 m"
+        "LdV = 2,40 + 1,70",
+        "LdV = 4,10 m"
       ]
     },
     {
       "type": "calcul",
       "lignes": [
         "LdT = LdH + LdV",
-        "LdT = 9.45 + 4.10",
+        "LdT = 9,45 + 4,10",
         "LdT = [illisible]"
       ]
     },
     {
       "type": "calcul",
       "lignes": [
-        "Larc = (2 * pi * R) / 4",
-        "Larc = (2 * pi * 0.925) / 4",
-        "Larc = 1.45 m"
+        "Larc = (2 x π x R) / 4",
+        "Larc = (2 x π x 0,925) / 4",
+        "Larc = 1,45 m"
       ]
     },
     {
       "type": "calcul",
       "lignes": [
         "LdT = LdH + LdV + Larc",
-        "LdT = 9.45 + 4.10 + 1.45",
+        "LdT = 9,45 + 4,10 + 1,45",
         "LdT = 15 m"
       ]
     },
@@ -58,9 +58,9 @@
     {
       "type": "calcul",
       "lignes": [
-        "V = LdT * h * l",
-        "V = 15 * 0.5 * 0.45",
-        "V = 3.375 m³"
+        "V = LdT x h x l",
+        "V = 15 x 0,5 x 0,45",
+        "V = 3,375 m³"
       ]
     }
   ],
